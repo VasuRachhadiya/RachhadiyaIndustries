@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rachhadiyaindustry.pages.dev/sitemap.xml

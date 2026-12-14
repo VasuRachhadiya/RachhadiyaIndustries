@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Rachhadiya Industries — Responsive Breakpoints
+   Supports Android, iPhone, Tablet, Laptop, and Desktop
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  .ri-navbar .navbar-collapse {
+    margin-top: 0.75rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .ri-navbar .nav-link {
+    padding: 0.75rem 0.5rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .ri-navbar .nav-link.active::after {
+    left: 0.5rem;
+    right: auto;
+    width: 28px;
+    bottom: 0.4rem;
+  }
+
+  .ri-section {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ri-hero {
+    min-height: auto;
+    padding: 4.5rem 0 3.75rem;
+  }
+
+  .ri-page-header {
+    padding: 3.5rem 0 2.5rem;
+  }
+
+  .ri-card {
+    padding: 1.5rem;
+  }
+
+  .ri-footer {
+    padding: 3.25rem 0 1.75rem;
+  }
+
+  .ri-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ri-navbar .navbar-brand img {
+    height: 34px;
+  }
+
+  .btn-ri-primary,
+  .btn-ri-outline {
+    width: 100%;
+  }
+
+  .ri-filter-btn {
+    flex: 1 1 calc(50% - 0.65rem);
+    text-align: center;
+  }
+}

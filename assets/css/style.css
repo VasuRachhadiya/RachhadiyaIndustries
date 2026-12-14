@@ -1,0 +1,664 @@
+/* ==========================================================================
+   Rachhadiya Industries — Core Stylesheet
+   Zero-Cost Industrial Corporate Design System
+   ========================================================================== */
+
+:root {
+  --bg-primary: #0B0C10;
+  --bg-secondary: #11151C;
+  --bg-elevated: #161B24;
+  --border-subtle: rgba(217, 217, 217, 0.12);
+  --border-accent: rgba(30, 136, 255, 0.45);
+  --metallic-silver: #D9D9D9;
+  --electric-blue: #1E88FF;
+  --electric-blue-hover: #3B99FF;
+  --electric-blue-glow: rgba(30, 136, 255, 0.22);
+  --text-white: #FFFFFF;
+  --text-muted: #A7AFBA;
+  --font-primary: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --font-heading: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --transition-base: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-white);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-white);
+  background-color: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-white);
+}
+
+p {
+  color: var(--text-muted);
+}
+
+a {
+  color: var(--electric-blue);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+a:hover {
+  color: var(--electric-blue-hover);
+}
+
+:focus-visible {
+  outline: 2px solid var(--electric-blue);
+  outline-offset: 3px;
+}
+
+/* Skip to content link for keyboard accessibility */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 10000;
+  padding: 10px 18px;
+  background: var(--electric-blue);
+  color: var(--text-white);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+  color: var(--text-white);
+}
+
+/* ==========================================================================
+   Navigation
+   ========================================================================== */
+.ri-navbar {
+  background-color: rgba(11, 12, 16, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.75rem 0;
+  transition: background-color var(--transition-base), border-color var(--transition-base);
+}
+
+.ri-navbar.is-scrolled {
+  background-color: rgba(11, 12, 16, 0.96);
+  border-bottom-color: rgba(30, 136, 255, 0.25);
+}
+
+.ri-navbar .navbar-brand img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.ri-navbar .nav-link {
+  color: var(--metallic-silver);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 0.625rem 1rem;
+  position: relative;
+}
+
+.ri-navbar .nav-link:hover,
+.ri-navbar .nav-link:focus-visible,
+.ri-navbar .nav-link.active {
+  color: var(--text-white);
+}
+
+.ri-navbar .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 0.35rem;
+  height: 2px;
+  background: var(--electric-blue);
+  border-radius: 2px;
+}
+
+.navbar-toggler {
+  border: 1px solid var(--border-subtle);
+  padding: 0.5rem 0.65rem;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 2px var(--electric-blue);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(217, 217, 217, 0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn-ri-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  color: var(--text-white);
+  background-color: var(--electric-blue);
+  border: 1px solid var(--electric-blue);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.btn-ri-primary:hover,
+.btn-ri-primary:focus-visible {
+  color: var(--text-white);
+  background-color: var(--electric-blue-hover);
+  border-color: var(--electric-blue-hover);
+  box-shadow: 0 8px 24px rgba(30, 136, 255, 0.28);
+  transform: translateY(-1px);
+}
+
+.btn-ri-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  color: var(--metallic-silver);
+  background-color: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-base), border-color var(--transition-base), background-color var(--transition-base), transform var(--transition-base);
+}
+
+.btn-ri-outline:hover,
+.btn-ri-outline:focus-visible {
+  color: var(--text-white);
+  border-color: var(--electric-blue);
+  background-color: rgba(30, 136, 255, 0.08);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Sections & Typography Helpers
+   ========================================================================== */
+.ri-section {
+  padding: 5.5rem 0;
+  position: relative;
+}
+
+.ri-section-alt {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ri-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--electric-blue);
+  margin-bottom: 0.85rem;
+}
+
+.ri-eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background-color: var(--electric-blue);
+  display: inline-block;
+}
+
+.ri-section-title {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.18;
+  margin-bottom: 1rem;
+}
+
+.ri-lead {
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  color: var(--text-muted);
+  max-width: 64ch;
+}
+
+/* ==========================================================================
+   Hero Section & Optional WebGL / Static Fallback
+   ========================================================================== */
+.ri-hero {
+  position: relative;
+  min-height: calc(100vh - 72px);
+  min-height: calc(100svh - 72px);
+  display: flex;
+  align-items: center;
+  padding: 6rem 0 5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 55% at 75% 35%, rgba(30, 136, 255, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 15% 80%, rgba(217, 217, 217, 0.05), transparent 65%),
+    var(--bg-primary);
+}
+
+.ri-hero-bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ri-hero-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(217, 217, 217, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(217, 217, 217, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at 60% 45%, black 25%, transparent 80%);
+  -webkit-mask-image: radial-gradient(circle at 60% 45%, black 25%, transparent 80%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+#hero-canvas-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+#hero-canvas-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ri-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.ri-hero-title {
+  font-size: clamp(2.25rem, 5vw, 3.85rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+}
+
+.ri-hero-subtitle {
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  color: var(--metallic-silver);
+  max-width: 54ch;
+  margin-bottom: 2rem;
+}
+
+.ri-page-header {
+  padding: 5rem 0 3.5rem;
+  background:
+    radial-gradient(ellipse 65% 60% at 80% 20%, rgba(30, 136, 255, 0.12), transparent 70%),
+    var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   Cards & Surfaces
+   ========================================================================== */
+.ri-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  height: 100%;
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.ri-section-alt .ri-card {
+  background-color: var(--bg-primary);
+}
+
+.ri-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-accent);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(30, 136, 255, 0.15);
+}
+
+.ri-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(30, 136, 255, 0.1);
+  border: 1px solid rgba(30, 136, 255, 0.28);
+  color: var(--electric-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.ri-icon-box img,
+.ri-icon-box svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ri-media-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+}
+
+.ri-media-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ri-media-frame:hover img {
+  transform: scale(1.03);
+}
+
+.ri-placeholder-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  background-color: rgba(30, 136, 255, 0.14);
+  color: var(--electric-blue);
+  border: 1px solid rgba(30, 136, 255, 0.3);
+}
+
+.ri-editable-notice {
+  background-color: rgba(30, 136, 255, 0.08);
+  border: 1px dashed rgba(30, 136, 255, 0.4);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1.15rem;
+  color: var(--metallic-silver);
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Products & Filtering
+   ========================================================================== */
+.ri-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ri-filter-btn {
+  min-height: 44px;
+  padding: 0.5rem 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--metallic-silver);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.ri-filter-btn:hover {
+  color: var(--text-white);
+  border-color: var(--electric-blue);
+}
+
+.ri-filter-btn.is-active {
+  color: var(--text-white);
+  background-color: var(--electric-blue);
+  border-color: var(--electric-blue);
+}
+
+.ri-product-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.ri-product-card .ri-product-img-wrap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ri-product-card .ri-product-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ri-product-card:hover .ri-product-img-wrap img {
+  transform: scale(1.04);
+}
+
+.ri-product-card .ri-product-body {
+  padding: 1.5rem;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.ri-division-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--electric-blue);
+  margin-bottom: 0.5rem;
+}
+
+/* ==========================================================================
+   Gallery & Lightbox Modal
+   ========================================================================== */
+.ri-gallery-item {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-secondary);
+  cursor: pointer;
+}
+
+.ri-gallery-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.ri-gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.ri-gallery-caption {
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ri-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10500;
+  background-color: rgba(11, 12, 16, 0.94);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.ri-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ri-lightbox-dialog {
+  position: relative;
+  max-width: 920px;
+  width: 100%;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ri-lightbox-dialog img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  display: block;
+  background-color: var(--bg-primary);
+}
+
+.ri-lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background-color: rgba(11, 12, 16, 0.85);
+  color: var(--text-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.ri-lightbox-close:hover {
+  border-color: var(--electric-blue);
+  background-color: var(--electric-blue);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.ri-footer {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  padding: 4.5rem 0 2rem;
+}
+
+.ri-footer-logo {
+  height: 42px;
+  width: auto;
+  margin-bottom: 1rem;
+}
+
+.ri-footer-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--metallic-silver);
+  margin-bottom: 1rem;
+}
+
+.ri-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ri-footer-links li {
+  margin-bottom: 0.55rem;
+}
+
+.ri-footer-links a {
+  color: var(--text-muted);
+  font-size: 0.925rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
+
+.ri-footer-links a:hover {
+  color: var(--text-white);
+}
+
+.ri-footer-bottom {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ri-back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--metallic-silver);
+  background-color: var(--bg-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ri-back-to-top:hover {
+  color: var(--text-white);
+  border-color: var(--electric-blue);
+}

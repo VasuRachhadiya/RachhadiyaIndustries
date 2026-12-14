@@ -1,0 +1,49 @@
+/* ==========================================================================
+   Rachhadiya Industries — Subtle Industrial Animations
+   ========================================================================== */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ri-ambient-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(30, 136, 255, 0.45), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .ri-card,
+  .btn-ri-primary,
+  .btn-ri-outline,
+  .ri-media-frame img,
+  .ri-product-card .ri-product-img-wrap img,
+  .ri-gallery-item img {
+    transition: none;
+  }
+
+  .ri-card:hover,
+  .btn-ri-primary:hover,
+  .btn-ri-outline:hover,
+  .ri-media-frame:hover img,
+  .ri-product-card:hover .ri-product-img-wrap img,
+  .ri-gallery-item:hover img {
+    transform: none;
+  }
+}

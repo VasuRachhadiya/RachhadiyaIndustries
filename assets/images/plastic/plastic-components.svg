@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Representative small-scale plastic manufacturing components and containers">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11151C" />
+      <stop offset="100%" stop-color="#0B0C10" />
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#1E88FF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#1E88FF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="polyBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A3444" />
+      <stop offset="100%" stop-color="#171D26" />
+    </linearGradient>
+    <linearGradient id="polyRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E88FF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#D9D9D9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#1E88FF" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+  <rect width="800" height="600" fill="url(#blueGlow)" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#D9D9D9" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="150" x2="800" y2="150" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="450" x2="800" y2="450" />
+    <line x1="200" y1="0" x2="200" y2="600" />
+    <line x1="400" y1="0" x2="400" y2="600" />
+    <line x1="600" y1="0" x2="600" y2="600" />
+  </g>
+
+  <!-- Molded industrial container -->
+  <g transform="translate(130, 175)">
+    <rect x="0" y="28" width="220" height="190" rx="14" fill="url(#polyBody)" stroke="#3B4758" stroke-width="2" />
+    <rect x="-10" y="8" width="240" height="28" rx="8" fill="#232B38" stroke="url(#polyRim)" stroke-width="2" />
+    <rect x="30" y="68" width="160" height="18" rx="4" fill="#0E1218" stroke="#2D3746" stroke-width="1.5" />
+    <rect x="30" y="106" width="160" height="18" rx="4" fill="#0E1218" stroke="#2D3746" stroke-width="1.5" />
+    <rect x="30" y="144" width="160" height="18" rx="4" fill="#0E1218" stroke="#2D3746" stroke-width="1.5" />
+  </g>
+
+  <!-- Precision molded cylindrical cap / housing -->
+  <g transform="translate(430, 145)">
+    <ellipse cx="115" cy="230" rx="105" ry="26" fill="#0E1218" stroke="#2D3746" stroke-width="2" />
+    <path d="M10,70 L10,230 A105,26 0 0,0 220,230 L220,70 Z" fill="url(#polyBody)" stroke="#3B4758" stroke-width="2" />
+    <ellipse cx="115" cy="70" rx="105" ry="26" fill="#252E3C" stroke="url(#polyRim)" stroke-width="2" />
+    <ellipse cx="115" cy="70" rx="64" ry="15" fill="#121720" stroke="#1E88FF" stroke-opacity="0.6" stroke-width="1.5" />
+    <line x1="65" y1="115" x2="65" y2="210" stroke="#D9D9D9" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round" />
+    <line x1="165" y1="115" x2="165" y2="210" stroke="#1E88FF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Small custom precision polymer component -->
+  <g transform="translate(320, 360)">
+    <rect x="0" y="0" width="150" height="90" rx="12" fill="#1F2734" stroke="url(#polyRim)" stroke-width="2" />
+    <circle cx="44" cy="45" r="18" fill="#0E1218" stroke="#1E88FF" stroke-width="2" />
+    <circle cx="106" cy="45" r="18" fill="#0E1218" stroke="#D9D9D9" stroke-opacity="0.55" stroke-width="2" />
+  </g>
+</svg>
