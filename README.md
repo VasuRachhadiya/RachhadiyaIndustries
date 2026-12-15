@@ -15,6 +15,38 @@ A zero-cost, responsive, static corporate website for **Rachhadiya Industries**,
 
 ---
 
+## Project Structure
+
+```text
+RachhadiyaIndustry/
+├── index.html
+├── about.html
+├── manufacturing.html
+├── products.html
+├── contact.html
+├── _headers
+├── robots.txt
+├── sitemap.xml
+├── LICENSE
+├── README.md
+├── assets/
+│   ├── css/
+│   ├── icons/
+│   ├── images/
+│   ├── js/
+│   └── vendor/
+└── docs/
+    ├── DEPENDENCY-AUDIT.md
+    ├── THIRD-PARTY-NOTICES.md
+    └── audit/
+        ├── RACHHADIYA_COMPLIANCE_AUDIT.md
+        └── ... (Cloudflare, CDN, Security, Privacy, Cost & Review reports)
+```
+
+See [docs/audit/RACHHADIYA_COMPLIANCE_AUDIT.md](./docs/audit/RACHHADIYA_COMPLIANCE_AUDIT.md), [docs/DEPENDENCY-AUDIT.md](./docs/DEPENDENCY-AUDIT.md), and [docs/THIRD-PARTY-NOTICES.md](./docs/THIRD-PARTY-NOTICES.md) for full compliance documentation.
+
+---
+
 ## Before Publishing: Replace Editable Placeholders
 
 Search for `[Placeholder:` across the HTML files and update with verified business information:
